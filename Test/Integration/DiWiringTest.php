@@ -39,6 +39,17 @@ class DiWiringTest extends TestCase
     }
 
     /**
+     * Built the way a generated FaqInterfaceFactory builds it: create(), through the preference.
+     *
+     * @return void
+     */
+    public function testTheFaqModelIsInstantiableViaDi(): void
+    {
+        $instance = Bootstrap::getObjectManager()->create(FaqInterface::class);
+        $this->assertInstanceOf(Faq::class, $instance);
+    }
+
+    /**
      * The table is a source in MageOS_Seo's pool, which the structured data and the llms documents
      * read: an entry saved here comes back through the pool.
      *
