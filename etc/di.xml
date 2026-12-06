@@ -11,6 +11,9 @@
     <preference for="MageOS\Faq\Api\Data\FaqSearchResultsInterface"
                 type="MageOS\Faq\Model\FaqSearchResults"/>
 
+    <preference for="MageOS\Faq\Api\Data\FaqInterface"
+                type="MageOS\Faq\Model\Faq"/>
+
     <!--
         This module's table is one FAQ source among any others in MageOS_Seo's pool, which the
         structured data and the llms documents read.
